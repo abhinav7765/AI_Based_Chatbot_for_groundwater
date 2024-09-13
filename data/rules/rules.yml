@@ -1,0 +1,215 @@
+version: "3.1"
+rules:
+  - rule: Handle greetings
+    steps:
+      - intent: greet
+      - action: utter_greet
+
+  - rule: Handle goodbyes
+    steps:
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - rule: Affirmations
+    steps:
+      - intent: affirm
+      - action: utter_affirmation
+
+  - rule: Denials
+    steps:
+      - intent: deny
+      - action: utter_denial
+
+  - rule: Handle thank you
+    steps:
+      - intent: thank
+      - action: utter_thank
+
+  - rule: Help request
+    steps:
+      - intent: help
+      - action: utter_help
+
+  - rule: Provide information
+    steps:
+      - intent: inform
+      - action: utter_provide_more_info
+
+  - rule: Handle out-of-scope queries
+    steps:
+      - intent: out_of_scope
+      - action: utter_out_of_scope
+
+  - rule: Ask the user to rephrase whenever they send a message with low NLU confidence
+    steps:
+      - intent: nlu_fallback
+      - action: utter_out_of_scope     
+
+  - rule: Provide groundwater usage information
+    steps:
+      - intent: ask_usage
+      - action: utter_usage
+
+  - rule: Provide groundwater sources
+    steps:
+      - intent: ask_sources
+      - action: utter_sources
+
+  - rule: Provide importance of groundwater
+    steps:
+      - intent: ask_importance
+      - action: utter_importance
+
+  - rule: Provide conservation tips
+    steps:
+      - intent: ask_conservation
+      - action: utter_conservation
+
+  - rule: Provide information on pollution
+    steps:
+      - intent: ask_pollution
+      - action: utter_pollution
+
+  - rule: Provide groundwater quality details
+    steps:
+      - intent: ask_quality
+      - action: utter_quality
+
+  - rule: Provide groundwater availability
+    steps:
+      - intent: ask_availability
+      - action: utter_availability
+
+  - rule: Provide groundwater laws
+    steps:
+      - intent: ask_laws
+      - action: utter_laws
+
+  - rule: Provide information on ownership
+    steps:
+      - intent: ask_ownership
+      - action: utter_ownership
+
+  - rule: Provide historical context
+    steps:
+      - intent: ask_history
+      - action: utter_history
+
+  - rule: Provide technology details
+    steps:
+      - intent: ask_technology
+      - action: utter_technology
+
+  - rule: Provide information on innovations
+    steps:
+      - intent: ask_innovation
+      - action: utter_innovation
+
+  - rule: Provide groundwater recharge methods
+    steps:
+      - intent: ask_recharge
+      - action: utter_recharge
+
+  - rule: Provide details on seasonal changes
+    steps:
+      - intent: ask_seasonal
+      - action: utter_seasonal
+
+  - rule: Provide ecological impact information
+    steps:
+      - intent: ask_ecosystem
+      - action: utter_ecosystem
+
+  - rule: Provide economic impact details
+    steps:
+      - intent: ask_economics
+      - action: utter_economics
+
+  # Rule: Handle general groundwater level query with follow-up questions
+  - rule: Groundwater level general query
+    steps:
+      - intent: ask_groundwater_level_general
+      - action: utter_ask_for_details  # Ask for missing details (e.g., year)
+      - slot_was_set:
+          - year
+      - action: action_fetch_groundwater_level_by_year
+
+  # Rule: Ask for additional information when missing year
+  - rule: Ask for additional information when missing year
+    steps:
+      - slot_was_set:
+          - year: null
+      - action: utter_ask_for_year
+      - slot_was_set:
+          - state
+      - slot_was_set:
+          - district
+
+  # Rule: Ask for state or district if missing
+  - rule: Ask for state or district if missing
+    steps:
+      - slot_was_set:
+          - year
+      - slot_was_set:
+          - state: null
+      - slot_was_set:
+          - district: null
+      - action: utter_ask_for_state_or_district
+
+  # Rule: If user provides both state and district
+  - rule: Handle groundwater query by year, state, and district
+    steps:
+      - slot_was_set:
+          - year
+      - slot_was_set:
+          - state
+      - slot_was_set:
+          - district
+      - action: action_fetch_groundwater_level_by_year_state_and_district
+
+  - rule: General term query
+    steps:
+     - intent: ask_terminology
+     - slot_was_set:
+       - term
+     - action: action_query_term
+
+  - rule: Respond to bot challenge
+    steps:
+      - intent: bot_challenge
+      - action: utter_bot_challenge
+
+  - rule: Respond to general CGWA NOC inquiry
+    steps:
+    - intent: ask_cgwa_noc_general
+    - action: utter_cgwa_noc_general
+
+  - rule: Respond to query about CGWA NOC process
+    steps:
+    - intent: ask_cgwa_noc_process
+    - action: utter_cgwa_noc_process
+
+  - rule: Respond to query about CGWA NOC objectives
+    steps:
+    - intent: ask_cgwa_noc_objective
+    - action: utter_cgwa_noc_objective
+
+  - rule: Respond to query about CGWA NOC benefits
+    steps:
+    - intent: ask_cgwa_noc_benefits
+    - action: utter_cgwa_noc_benefits
+
+  - rule: Respond to query about CGWA NOC compliance
+    steps:
+    - intent: ask_cgwa_noc_compliance
+    - action: utter_cgwa_noc_compliance
+
+  - rule: Respond to query about CGWA NOC water security
+    steps:
+    - intent: ask_cgwa_noc_water_security
+    - action: utter_cgwa_noc_water_security
+
+  - rule: Respond with link
+    steps:
+    - intent: ask_cgwa_noc_link
+    - action: utter_cgwa_noc_application_link

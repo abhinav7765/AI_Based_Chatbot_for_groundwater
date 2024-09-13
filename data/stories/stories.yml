@@ -1,0 +1,429 @@
+version: "3.1"
+stories:
+  - story: greet and provide groundwater information
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_groundwater_info
+      - action: utter_groundwater_info
+
+  - story: goodbye after asking for groundwater usage
+    steps:
+      - intent: ask_usage
+      - action: utter_usage
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: thank you followed by a request for more details
+    steps:
+      - intent: thank
+      - action: utter_thank
+      - intent: inform
+      - action: utter_provide_more_info
+
+  - story: user needs help with a specific issue
+    steps:
+      - intent: help
+      - action: utter_help
+      - intent: ask_quality
+      - action: utter_quality
+
+  - story: user asks multiple questions about groundwater
+    steps:
+      - intent: ask_groundwater_info
+      - action: utter_groundwater_info
+      - intent: ask_sources
+      - action: utter_sources
+      - intent: ask_importance
+      - action: utter_importance
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: handling out-of-scope queries
+    steps:
+      - intent: out_of_scope
+      - action: utter_out_of_scope
+      - intent: help
+      - action: utter_help
+
+  - story: user requests information on pollution and then asks for laws
+    steps:
+      - intent: ask_pollution
+      - action: utter_pollution
+      - intent: ask_laws
+      - action: utter_laws
+
+  - story: user inquires about technology and innovations, then thanks
+    steps:
+      - intent: ask_technology
+      - action: utter_technology
+      - intent: ask_innovation
+      - action: utter_innovation
+      - intent: thank
+      - action: utter_thank
+
+  - story: seasonal changes and conservation tips
+    steps:
+      - intent: ask_seasonal
+      - action: utter_seasonal
+      - intent: ask_conservation
+      - action: utter_conservation
+
+  - story: asking for groundwater recharge methods and economic impact
+    steps:
+      - intent: ask_recharge
+      - action: utter_recharge
+      - intent: ask_economics
+      - action: utter_economics
+
+
+  - story: groundwater availability and its impact on ecosystems
+    steps:
+      - intent: ask_availability
+      - action: utter_availability
+      - intent: ask_ecosystem
+      - action: utter_ecosystem
+
+  - story: user says goodbye after asking a series of questions
+    steps:
+      - intent: ask_usage
+      - action: utter_usage
+      - intent: ask_quality
+      - action: utter_quality
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: help request followed by a definition query
+    steps:
+      - intent: help
+      - action: utter_help
+      - intent: ask_terminology
+      - action: action_query_term
+
+  - story: requesting info on history and laws, then thanking
+    steps:
+      - intent: ask_history
+      - action: utter_history
+      - intent: ask_laws
+      - action: utter_laws
+      - intent: thank
+      - action: utter_thank
+
+  - story: inquiry about groundwater’s impact and conservation tips
+    steps:
+      - intent: ask_importance
+      - action: utter_importance
+      - intent: ask_conservation
+      - action: utter_conservation
+
+  - story: technology and innovation followed by a goodbye
+    steps:
+      - intent: ask_technology
+      - action: utter_technology
+      - intent: ask_innovation
+      - action: utter_innovation
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: complex user interaction with multiple intents
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_usage
+      - action: utter_usage
+      - intent: ask_quality
+      - action: utter_quality
+      - intent: thank
+      - action: utter_thank
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: handling unexpected questions with information and help
+    steps:
+      - intent: out_of_scope
+      - action: utter_out_of_scope
+      - intent: inform
+      - action: utter_provide_more_info
+      - intent: help
+      - action: utter_help
+
+  - story: environmental impact and economic impact inquiries
+    steps:
+      - intent: ask_ecosystem
+      - action: utter_ecosystem
+      - intent: ask_economics
+      - action: utter_economics
+
+  - story: user explores groundwater from different perspectives
+    steps:
+      - intent: ask_groundwater_info
+      - action: utter_groundwater_info
+      - intent: ask_importance
+      - action: utter_importance
+      - intent: ask_pollution
+      - action: utter_pollution
+      - intent: ask_recharge
+      - action: utter_recharge
+
+  - story: seasonal changes and technological advancements
+    steps:
+      - intent: ask_seasonal
+      - action: utter_seasonal
+      - intent: ask_technology
+      - action: utter_technology
+
+  - story: groundwater management and conservation practices
+    steps:
+      - intent: ask_management
+      - action: utter_management
+      - intent: ask_conservation
+      - action: utter_conservation
+
+  - story: user’s query about groundwater laws followed by help
+    steps:
+      - intent: ask_laws
+      - action: utter_laws
+      - intent: help
+      - action: utter_help
+
+  - story: requesting info on groundwater availability and its impact on ecosystems
+    steps:
+      - intent: ask_availability
+      - action: utter_availability
+      - intent: ask_ecosystem
+      - action: utter_ecosystem
+
+  - story: user explores various groundwater-related topics
+    steps:
+      - intent: ask_usage
+      - action: utter_usage
+      - intent: ask_sources
+      - action: utter_sources
+      - intent: ask_importance
+      - action: utter_importance
+      - intent: ask_quality
+      - action: utter_quality
+  - story: User explores groundwater from different angles
+    steps:
+      - intent: ask_groundwater_info
+      - action: utter_groundwater_info
+      - intent: ask_importance
+      - action: utter_importance
+      - intent: ask_pollution
+      - action: utter_pollution
+      - intent: ask_recharge
+      - action: utter_recharge
+
+  - story: Handling out-of-scope questions with information and help
+    steps:
+      - intent: out_of_scope
+      - action: utter_out_of_scope
+      - intent: inform
+      - action: utter_provide_more_info
+      - intent: help
+      - action: utter_help
+
+  - story: Goodbye after series of questions
+    steps:
+      - intent: ask_groundwater_info
+      - action: utter_groundwater_info
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: Handling user asking multiple questions
+    steps:
+      - intent: ask_groundwater_info
+      - action: utter_groundwater_info
+      - intent: ask_usage
+      - action: utter_usage
+      - intent: ask_sources
+      - action: utter_sources
+
+  - story: Thank you and follow-up request
+    steps:
+      - intent: thank
+      - action: utter_thank
+      - intent: inform
+      - action: utter_provide_more_info
+
+  - story: User asks for help with specific issue
+    steps:
+      - intent: help
+      - action: utter_help
+      - intent: ask_quality
+      - action: utter_quality
+
+  - story: User thanks and then requests more details
+    steps:
+      - intent: thank
+      - action: utter_thank
+      - intent: inform
+      - action: utter_provide_more_info
+
+  
+  - story: User inquires about environmental and economic impacts
+    steps:
+      - intent: ask_ecosystem
+      - action: utter_ecosystem
+      - intent: ask_economics
+      - action: utter_economics
+
+
+  - story: Seasonal changes followed by technology query
+    steps:
+      - intent: ask_seasonal
+      - action: utter_seasonal
+      - intent: ask_technology
+      - action: utter_technology
+
+  - story: Groundwater management and conservation practices
+    steps:
+      - intent: ask_management
+      - action: utter_management
+      - intent: ask_conservation
+      - action: utter_conservation
+
+  - story: User queries about groundwater laws and then needs help
+    steps:
+      - intent: ask_laws
+      - action: utter_laws
+      - intent: help
+      - action: utter_help
+
+  - story: Information on groundwater availability and ecosystem impact
+    steps:
+      - intent: ask_availability
+      - action: utter_availability
+      - intent: ask_ecosystem
+      - action: utter_ecosystem
+
+  - story: groundwater management and conservation practices
+    steps:
+    - intent: ask_management
+    - action: utter_management
+    - intent: ask_conservation
+    - action: utter_conservation
+
+
+  # Story: Handling groundwater level query by year and state
+  - story: Groundwater level by year and state
+    steps:
+      - intent: ask_groundwater_level_by_year_and_state
+      - action: action_fetch_groundwater_level_by_year_and_state
+
+  # Story: Handling groundwater level query by year and district
+  - story: Groundwater level by year and district
+    steps:
+      - intent: ask_groundwater_level_by_year_and_district
+      - action: action_fetch_groundwater_level_by_year_and_district
+
+  # Story: Handling groundwater level query by year, state, and district
+  - story: Groundwater level by year, state, and district
+    steps:
+      - intent: ask_groundwater_level_by_year_state_and_district
+      - action: action_fetch_groundwater_level_by_year_state_and_district
+
+  # Story: Handling general groundwater level query without specifics
+  - story: General groundwater level query
+    steps:
+      - intent: ask_groundwater_level_general
+      - action: utter_ask_for_details
+      - slot_was_set:
+          - year: <value>
+      - action: action_fetch_groundwater_level_by_year  # Fetch based on the year, or prompt further if needed
+
+  - story: User asks about general CGWA NOC information
+    steps:
+    - intent: ask_cgwa_noc_general
+    - action: utter_cgwa_noc_general
+  
+  - story: User asks about the process of obtaining CGWA NOC
+    steps:
+    - intent: ask_cgwa_noc_process
+    - action: utter_cgwa_noc_process
+
+  - story: User asks about the objectives or purpose of CGWA NOC
+    steps:
+    - intent: ask_cgwa_noc_objective
+    - action: utter_cgwa_noc_objective
+
+  - story: User asks about the benefits of CGWA NOC
+    steps:
+    - intent: ask_cgwa_noc_benefits
+    - action: utter_cgwa_noc_benefits
+
+  - story: User asks about compliance and penalties for CGWA NOC
+    steps:
+    - intent: ask_cgwa_noc_compliance
+    - action: utter_cgwa_noc_compliance
+
+  - story: User asks about CGWA NOC's role in water security
+    steps:
+    - intent: ask_cgwa_noc_water_security
+    - action: utter_cgwa_noc_water_security
+
+  - story: ask_rainwater_harvesting story
+    steps:
+      - intent: ask_rainwater_harvesting
+      - action: utter_rainwater_harvesting
+
+  - story: ask_artificial_recharge story
+    steps:
+      - intent: ask_artificial_recharge
+      - action: utter_artificial_recharge
+
+  - story: ask_groundwater_monitoring story
+    steps:
+      - intent: ask_groundwater_monitoring
+      - action: utter_groundwater_monitoring
+
+  - story: ask_regulating_groundwater_extraction story
+    steps:
+      - intent: ask_regulating_groundwater_extraction
+      - action: utter_regulating_groundwater_extraction
+
+  - story: ask_conjunctive_use story
+    steps:
+      - intent: ask_conjunctive_use
+      - action: utter_conjunctive_use
+
+  - story: ask_sustainable_agriculture story
+    steps:
+      - intent: ask_sustainable_agriculture
+      - action: utter_sustainable_agriculture
+
+  - story: ask_managed_aquifer_recharge story
+    steps:
+      - intent: ask_managed_aquifer_recharge
+      - action: utter_managed_aquifer_recharge
+
+  - story: ask_water_conservation story
+    steps:
+      - intent: ask_water_conservation
+      - action: utter_water_conservation
+
+  - story: ask_wastewater_reuse story
+    steps:
+      - intent: ask_wastewater_reuse
+      - action: utter_wastewater_reuse
+
+  - story: ask_pollution_control story
+    steps:
+      - intent: ask_pollution_control
+      - action: utter_pollution_control
+
+  - story: ask_groundwater_legislation story
+    steps:
+      - intent: ask_groundwater_legislation
+      - action: utter_groundwater_legislation
+
+  - story: ask_climate_resilience story
+    steps:
+      - intent: ask_climate_resilience
+      - action: utter_climate_resilience
+
+  - story: user asks for groundwater management practices
+    steps:
+      - intent: gw_management_practices
+      - action: utter_gw_management_practices
+

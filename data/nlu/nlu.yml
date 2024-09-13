@@ -1,0 +1,567 @@
+version: "3.1"
+
+nlu:
+
+  - intent: greet
+    examples: |
+      - hello
+      - hi
+      - hey
+      - good morning
+      - good evening
+      - howdy
+      - greetings
+      - hi there
+      - hey there
+      - what's up
+
+  - intent: goodbye
+    examples: |
+      - bye
+      - goodbye
+      - see you later
+      - talk to you later
+      - farewell
+      - catch you later
+      - take care
+      - I'm out
+      - peace out
+      - later
+
+  - intent: affirm
+    examples: |
+      - yes
+      - sure
+      - absolutely
+      - correct
+      - that's right
+      - yup
+      - yeah
+      - of course
+      - definitely
+      - sounds good
+
+  - intent: deny
+    examples: |
+      - no
+      - nope
+      - not really
+      - I don't think so
+      - nah
+      - no way
+      - negative
+      - I don't agree
+      - not at all
+
+  - intent: thank
+    examples: |
+      - thanks
+      - thank you
+      - appreciate it
+      - many thanks
+      - much appreciated
+      - thanks a lot
+      - thanks so much
+      - thank you very much
+      - grateful for your help
+
+  - intent: bot_challenge
+    examples: |
+      - Are you a bot?
+      - Are you real?
+      - What are you?
+      - Are you human?
+      - Prove you're not a bot
+
+
+  - intent: help
+    examples: |
+      - I need help
+      - can you help me?
+      - help me out
+      - I need assistance
+      - give me a hand
+      - I need some guidance
+      - could you assist me?
+      - I need support
+      - could you help me with this?
+
+  - intent: inform
+    examples: |
+      - I want to learn more
+      - I have a question
+      - I'm curious about something
+      - I'd like to know more
+      - I need information
+      - can you inform me?
+      - provide me with details
+      - tell me more about this
+      - I'm interested in this topic
+
+  - intent: ask_usage
+    examples: |
+      - How is groundwater used?
+      - What are the uses of groundwater?
+      - How do we use groundwater?
+      - Can you tell me the uses of groundwater?
+      - Where is groundwater used?
+
+  - intent: ask_sources
+    examples: |
+      - What are the sources of groundwater?
+      - Where does groundwater come from?
+      - Can you tell me about groundwater sources?
+      - How is groundwater sourced?
+      - What are the main sources of groundwater?
+
+  - intent: ask_importance
+    examples: |
+      - Why is groundwater important?
+      - What is the importance of groundwater?
+      - Why should we care about groundwater?
+      - How important is groundwater?
+      - Why does groundwater matter?
+
+  - intent: ask_conservation
+    examples: |
+      - How can we conserve groundwater?
+      - What are the methods of groundwater conservation?
+      - How do we protect groundwater?
+      - Groundwater conservation tips, please
+      - What are the best practices for conserving groundwater?
+
+  - intent: ask_pollution
+    examples: |
+      - What causes groundwater pollution?
+      - How is groundwater polluted?
+      - What are the sources of groundwater pollution?
+      - How can we prevent groundwater pollution?
+      - Tell me about groundwater pollution
+
+  - intent: ask_quality
+    examples: |
+      - What is the quality of groundwater?
+      - How do we test groundwater quality?
+      - Is groundwater safe to drink?
+      - How can groundwater quality be improved?
+      - What factors affect groundwater quality?
+
+  - intent: ask_availability
+    examples: |
+      - Is groundwater available everywhere?
+      - Where can groundwater be found?
+      - How much groundwater is available?
+      - What regions have groundwater scarcity?
+      - Can we run out of groundwater?
+
+  - intent: ask_laws
+    examples: |
+      - Are there laws about groundwater use?
+      - What are the groundwater regulations?
+      - Who regulates groundwater usage?
+      - Can you tell me about groundwater laws?
+      - What are the legal restrictions on groundwater?
+
+  - intent: ask_ownership
+    examples: |
+      - Who owns groundwater?
+      - Is groundwater public or private property?
+      - Can individuals own groundwater?
+      - What are the rules about groundwater ownership?
+      - Tell me about groundwater rights
+
+  - intent: ask_history
+    examples: |
+      - What is the history of groundwater use?
+      - When did we start using groundwater?
+      - Tell me about the history of groundwater
+      - How has groundwater use changed over time?
+      - What's the background of groundwater usage?
+
+  - intent: ask_technology
+    examples: |
+      - What technology is used to extract groundwater?
+      - How do we extract groundwater?
+      - Tell me about groundwater extraction technology
+      - What tools are used for groundwater extraction?
+      - How has technology improved groundwater extraction?
+
+  - intent: ask_innovation
+    examples: |
+      - What are the innovations in groundwater management?
+      - How is groundwater management improving?
+      - Tell me about new technologies in groundwater conservation
+      - What innovations are happening in groundwater?
+      - How is groundwater management changing?
+
+  - intent: ask_recharge
+    examples: |
+      - How is groundwater recharged?
+      - What are the methods of groundwater recharge?
+      - Can groundwater be replenished?
+      - How does groundwater recharge work?
+      - What are the best practices for groundwater recharge?
+
+  - intent: ask_seasonal
+    examples: |
+      - Does groundwater availability change seasonally?
+      - How does the season affect groundwater levels?
+      - What happens to groundwater in dry seasons?
+      - Is groundwater affected by seasons?
+      - Tell me about seasonal changes in groundwater levels
+
+  - intent: ask_ecosystem
+    examples: |
+      - How does groundwater support ecosystems?
+      - What is the relationship between groundwater and ecosystems?
+      - How do ecosystems rely on groundwater?
+      - Tell me about the ecological importance of groundwater
+      - How do animals and plants use groundwater?
+
+  - intent: ask_economics
+    examples: |
+      - What is the economic value of groundwater?
+      - How does groundwater affect the economy?
+      - Tell me about groundwater's economic impact
+      - How much is groundwater worth?
+      - What industries rely on groundwater?
+
+  - intent: ask_groundwater_info
+    examples: |
+      - Can you tell me about groundwater?
+      - What is groundwater?
+      - I need information on groundwater.
+      - What do you know about groundwater?
+      - Tell me more about groundwater.
+      - Groundwater details, please.
+      - What can you tell me about groundwater?
+      - Explain groundwater to me.
+      - I want to know about groundwater.
+      - Provide information on groundwater.
+      - Give me details about groundwater.
+      - What exactly is groundwater?
+      - Describe groundwater.
+      - What’s groundwater all about?
+      - Share some info on groundwater.
+      - How does groundwater work?
+      - What’s the role of groundwater?
+      - Can you explain groundwater to me?
+      - I have questions about groundwater.
+      - Provide me with groundwater information.
+      - What is the significance of groundwater?
+      - Tell me about the significance of groundwater.
+      - Groundwater: what’s that?
+      - Give me a summary of groundwater.
+      - What’s groundwater used for?
+      - I’m interested in groundwater information.
+      - What can you tell me about its uses?
+      - Tell me the basics about groundwater.
+      - What do people use groundwater for?
+      - What’s the importance of groundwater?
+      
+  - intent: ask_management
+    examples: |
+      - How is groundwater managed?
+      - What are the practices for managing groundwater?
+      - Tell me about groundwater management.
+      - What methods are used for groundwater management?
+      - How do we manage groundwater resources?
+      - Can you explain groundwater management?
+      - What strategies are in place for managing groundwater?
+      - How is groundwater conserved and managed?
+      - What is done to manage groundwater supplies?
+      - Describe the management of groundwater.
+      - What are the key practices in groundwater management?
+      - How is groundwater regulated?
+      - What are the regulations for groundwater management?
+      - Can you provide information on managing groundwater?
+      - What measures are taken to manage groundwater?
+      - How does groundwater management work?
+      - What are the main strategies for groundwater management?
+      - How do authorities manage groundwater resources?
+      - What is involved in groundwater management?
+      - Explain the principles of groundwater management.
+
+  # Intent: Asking for groundwater level with year and state
+  - intent: ask_groundwater_level_by_year_and_state
+    examples: |
+      - What was the groundwater level in [2020](year) for [Bihar](state)?
+      - Tell me the water level in [Bihar](state) in [2020](year).
+      - I want to know the groundwater level for [Bihar](state) in [2020](year).
+      - Groundwater data for [Bihar](state) in [2020](year).
+      - Can you provide the water level in [Bihar](state) for [2020](year)?
+
+  # Intent: Asking for groundwater level with year and district
+  - intent: ask_groundwater_level_by_year_and_district
+    examples: |
+      - What was the groundwater level in [2020](year) in [Patna](district)?
+      - Tell me the water level in [Patna](district) for [2020](year).
+      - I want to know the groundwater level in [Patna](district) for [2020](year).
+      - Groundwater data for [Patna](district) in [2020](year).
+      - Can you provide the water level in [Patna](district) for [2020](year)?
+
+  # Intent: Asking for groundwater level with year, state, and district
+  - intent: ask_groundwater_level_by_year_state_and_district
+    examples: |
+      - What was the groundwater level in [2020](year) for [Bihar](state) and [Patna](district)?
+      - What was the groundwater level in [Patna](district), [Bihar](state) in [2020](year)?
+      - Tell me the water level in [Patna](district), [Bihar](state) in [2020](year).
+      - I want to know the groundwater level in [Patna](district), [Bihar](state) in [2020](year).
+      - Groundwater data for [Patna](district), [Bihar](state) in [2020](year).
+      - Can you provide the water level in [Patna](district), [Bihar](state) for [2020](year)?
+
+  # Intent: General question without specifying any details
+  - intent: ask_groundwater_level_general
+    examples: |
+      - What is the water level?
+      - Can you tell me the groundwater level?
+      - Show me the water level.
+      - I want to know the groundwater level.
+      - Water level information, please.
+
+  - intent: ask_terminology
+    examples: |
+      - what is [hydraulic conductivity](term)?
+      - can you define [aquifer recharge](term)?
+      - what does [groundwater level](term) mean?
+      - give me the meaning of [specific yield](term).
+      - tell me about [piezometric surface](term).
+      - what do you know about [water table](term)?
+      - please explain [confined aquifer](term).
+      - I'd like to know about [base flow](term).
+      - can you elaborate on [saturated zone](term)?
+      - explain the concept of [hydrologic cycle](term).
+      - how would you define [transmissivity coefficient](term)?
+      - could you discuss [evapotranspiration rate](term)?
+      - what exactly is [porosity of soil](term)?
+      - provide details on [hydraulic gradient](term).
+      - help me understand [groundwater flow](term).
+      - explain [aquifer properties](term).
+      - what is [groundwater](term)?
+      - can you define [aquifer](term)?
+      - what does [recharge](term) mean?
+      - give me the meaning of [permeability](term).
+      - tell me about [evaporation](term).
+      - what do you know about [porosity](term)?
+      - please explain [water](term).
+      - I'd like to know about [saturation](term).
+      - can you elaborate on [precipitation](term)?
+      - explain the concept of [infiltration](term).
+      - how would you define [discharge](term)?
+      - could you discuss [runoff](term)?
+      - what exactly is [hydrology](term)?
+      - provide details on [transpiration](term).
+      - help me understand [wells](term).
+      - explain [aquifers](term).
+
+
+  - intent: out_of_scope
+    examples: |
+      - What’s the weather today?
+      - Can you book a flight for me?
+      - I want to order food
+      - Do you know any jokes?
+      - What's your favorite color?
+      - Can you tell me a story?
+      - How old are you?
+      - Are you a real person?
+      - Do you play games?
+      - I want to order food
+      - What is 2 + 2?
+      - Who's the US President?      
+
+  - intent: ask_cgwa_noc_general
+    examples: |
+      - What is CGWA NOC?
+      - Can you explain CGWA NOC?
+      - Tell me about CGWA NOC.
+      - Explain CGWA NOC.
+      - Give me information about CGWA NOC.
+      - What is the role of CGWA NOC?
+      - What is the importance of CGWA NOC?
+
+  - intent: ask_cgwa_noc_process
+    examples: |
+      - What is the process of getting CGWA NOC?
+      - How do I get a CGWA NOC?
+      - What is the procedure to obtain a CGWA NOC?
+      - What are the steps to apply for CGWA NOC?
+      - How can an industry get a CGWA NOC?
+
+  - intent: ask_cgwa_noc_objective
+    examples: |
+      - What are the objectives of CGWA NOC?
+      - What is the purpose of CGWA NOC?
+      - Why do I need a CGWA NOC?
+      - Why is CGWA NOC necessary for industries?
+      - What does CGWA NOC aim to achieve?
+
+  - intent: ask_cgwa_noc_benefits
+    examples: |
+      - What are the benefits of CGWA NOC?
+      - How does CGWA NOC help in water management?
+      - What are the advantages of having a CGWA NOC?
+      - How does CGWA NOC promote sustainability?
+      - How does CGWA NOC protect the environment?
+
+  - intent: ask_cgwa_noc_compliance
+    examples: |
+      - What happens if I don't have a CGWA NOC?
+      - Are there penalties for not having a CGWA NOC?
+      - What are the consequences of extracting groundwater without CGWA NOC?
+      - Do I need CGWA NOC before using groundwater?
+
+  - intent: ask_cgwa_noc_water_security
+    examples: |
+      - How does CGWA NOC ensure water security?
+      - How does CGWA NOC help prevent groundwater depletion?
+      - What role does CGWA NOC play in environmental protection?
+      - How does CGWA NOC help in maintaining ecological balance?
+
+  - intent: ask_cgwa_noc_link
+    examples: |
+      - Where can I apply for CGWA NOC?
+      - How can I apply for the CGWA NOC?
+      - I need to apply for the CGWA NOC, where can I do that?
+      - What is the link to apply for a CGWA NOC?
+      - How do I apply for a groundwater NOC online?
+      - Can you give me the link for CGWA NOC application?
+      - Where do I apply for CGWA NOC online?
+      - What is the website to get CGWA NOC?
+      - Please provide the website to apply for CGWA NOC.
+      - Where can I submit my application for a CGWA NOC?
+      - How can I apply for NOC online for groundwater extraction?
+      - Give me the link to apply for NOC.
+      - I need the online application link for CGWA NOC.
+      - Where do I apply for CGWA NOC online?
+      - Where do I get the application link for CGWA NOC?
+  
+  - intent: ask_rainwater_harvesting
+    examples: |
+      - What is rainwater harvesting?
+      - How does rainwater harvesting help in groundwater management?
+      - Can you explain the role of rainwater harvesting?
+      - How does rooftop rainwater harvesting work?
+      - What are the benefits of rainwater harvesting?
+      - How does surface runoff harvesting improve groundwater recharge?
+      - What is the impact of rainwater harvesting on soil erosion?
+
+  - intent: ask_artificial_recharge
+    examples: |
+      - What is artificial groundwater recharge?
+      - How can artificial recharge help in groundwater management?
+      - Explain the concept of recharge wells.
+      - What is a percolation tank, and how does it work?
+      - How do recharge trenches improve groundwater levels?
+      - What are the methods for artificial groundwater recharge?
+      - Can you explain the benefits of recharge wells for groundwater?
+
+  - intent: ask_groundwater_monitoring
+    examples: |
+      - How is groundwater monitoring done?
+      - What is the importance of monitoring groundwater levels?
+      - Can you explain the tools used for groundwater monitoring?
+      - How do IoT sensors help monitor groundwater?
+      - Why is groundwater assessment important?
+      - What is the role of hydrological models in groundwater management?
+      - How do monitoring wells track groundwater fluctuations?
+
+  - intent: ask_regulating_groundwater_extraction
+    examples: |
+      - How do we regulate groundwater extraction?
+      - What is the role of NOCs in groundwater extraction?
+      - How do groundwater user cooperatives work?
+      - What is a quota system for groundwater extraction?
+      - How does regulation help prevent groundwater over-exploitation?
+      - Can industries extract groundwater without permits?
+      - What are the benefits of regulated groundwater extraction?
+
+  - intent: ask_conjunctive_use
+    examples: |
+      - What is conjunctive use of surface water and groundwater?
+      - How does conjunctive water use help in irrigation?
+      - Can you explain the idea of surface water storage for groundwater management?
+      - What is the importance of surface and groundwater integration?
+      - How can treated surface water reduce groundwater usage?
+      - How does conjunctive use help balance water supply in dry areas?
+      - Can you explain supplementary irrigation using groundwater?
+
+  - intent: ask_sustainable_agriculture
+    examples: |
+      - What are sustainable agricultural practices for groundwater conservation?
+      - How does drip irrigation conserve groundwater?
+      - Can you explain the benefits of sprinkler irrigation for groundwater management?
+      - What are drought-resistant crops and how do they help save water?
+      - How does mulching reduce the need for groundwater in farming?
+      - Can crop rotation help conserve groundwater resources?
+      - What are water-efficient irrigation practices for farmers?
+
+  - intent: ask_managed_aquifer_recharge
+    examples: |
+      - What is managed aquifer recharge?
+      - How does aquifer storage and recovery work?
+      - Can you explain recharge weirs and their benefits for groundwater?
+      - What is an infiltration gallery and how does it help recharge groundwater?
+      - How does artificial aquifer recharge benefit groundwater sustainability?
+      - What are the advantages of managed aquifer recharge for drought-prone areas  ?
+
+  - intent: ask_water_conservation
+    examples: |
+      - What are effective water conservation practices?
+      - How can water-efficient fixtures reduce groundwater demand?
+      - Can leak detection help save groundwater?
+      - Why is public awareness important for groundwater conservation?
+      - How does pricing water help manage groundwater demand?
+      - What are the benefits of reducing water wastage in homes?
+      - How do tariffs encourage groundwater conservation?
+
+  - intent: ask_wastewater_reuse
+    examples: |
+      - How does wastewater treatment help conserve groundwater?
+      - Can greywater recycling reduce groundwater usage?
+      - What is the role of treated wastewater in irrigation?
+      - How can industries reuse wastewater for groundwater conservation?
+      - What is the benefit of recycling wastewater in urban areas?
+      - Can treated wastewater be used in agriculture to save groundwater?
+      - How does industrial water reuse reduce reliance on groundwater?
+
+  - intent: ask_pollution_control
+    examples: |
+      - How can we control groundwater pollution?
+      - What are effective groundwater protection methods?
+      - Can septic tank management help prevent groundwater contamination?
+      - How does proper waste disposal protect groundwater?
+      - What is the role of nutrient management in groundwater quality?
+      - How can we control pesticide leaching into groundwater?
+      - Why is pollution control important for groundwater management?
+
+  - intent: ask_groundwater_legislation
+    examples: |
+      - What are the laws governing groundwater extraction?
+      - How does groundwater legislation help sustainable usage?
+      - What role do local water authorities play in managing groundwater?
+      - What are the legal frameworks for groundwater management?
+      - Can community involvement improve groundwater governance?
+      - How do groundwater laws help ensure equitable water access?
+      - What are the regulations on groundwater usage in industries?
+
+  - intent: ask_climate_resilience
+    examples: |
+      - What is climate-resilient groundwater management?
+      - How does integrated water resource management help groundwater sustainability?
+      - What are drought contingency plans for water conservation?
+      - How can climate modeling improve groundwater management?
+      - Why is climate resilience important in groundwater conservation?
+      - How do we manage groundwater during extreme weather events?
+      - What is the impact of climate change on groundwater resources?
+
+  - intent: gw_management_practices
+    examples: |
+      - What are the best practices for groundwater management?
+      - Can you tell me about groundwater management techniques?
+      - How should groundwater be managed effectively?
+      - What are some strategies for managing groundwater resources?
+      - Describe the practices for sustainable groundwater management.
+      - What techniques are used in groundwater management?
+      - How can we manage groundwater to ensure sustainability?
+      - What is involved in effective groundwater management?

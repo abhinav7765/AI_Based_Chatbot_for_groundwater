@@ -1,0 +1,6 @@
+myenv/
+models/
+.rasa/
+test/
+__init__.py
+actions/__pycache__/
