@@ -122,13 +122,7 @@ nlu:
       - How important is groundwater?
       - Why does groundwater matter?
 
-  - intent: ask_conservation
-    examples: |
-      - How can we conserve groundwater?
-      - What are the methods of groundwater conservation?
-      - How do we protect groundwater?
-      - Groundwater conservation tips, please
-      - What are the best practices for conserving groundwater?
+
 
   - intent: ask_pollution
     examples: |
@@ -259,28 +253,7 @@ nlu:
       - What do people use groundwater for?
       - What’s the importance of groundwater?
       
-  - intent: ask_management
-    examples: |
-      - How is groundwater managed?
-      - What are the practices for managing groundwater?
-      - Tell me about groundwater management.
-      - What methods are used for groundwater management?
-      - How do we manage groundwater resources?
-      - Can you explain groundwater management?
-      - What strategies are in place for managing groundwater?
-      - How is groundwater conserved and managed?
-      - What is done to manage groundwater supplies?
-      - Describe the management of groundwater.
-      - What are the key practices in groundwater management?
-      - How is groundwater regulated?
-      - What are the regulations for groundwater management?
-      - Can you provide information on managing groundwater?
-      - What measures are taken to manage groundwater?
-      - How does groundwater management work?
-      - What are the main strategies for groundwater management?
-      - How do authorities manage groundwater resources?
-      - What is involved in groundwater management?
-      - Explain the principles of groundwater management.
+
 
   # Intent: Asking for groundwater level with year and state
   - intent: ask_groundwater_level_by_year_and_state

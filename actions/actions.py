@@ -53,7 +53,7 @@ def fetch_water_level(year: Optional[Text] = None, state: Optional[Text] = None,
         fiscal_year = convert_to_fiscal_year(int(year)) if year else None
 
         # Construct the SQL query based on the available parameters
-        query = "SELECT * FROM pre_monsoon_water_levels_post_monsoon_water_levels_1725084720257 WHERE 1=1"
+        query = "SELECT * FROM pre_monsoon_water_levels_post_monsoon_water_levels_1725084720257 WHERE 1=1 "
         params = []
 
         if year:
@@ -67,7 +67,7 @@ def fetch_water_level(year: Optional[Text] = None, state: Optional[Text] = None,
         if district:
             query += " AND District = %s"
             params.append(district)
-
+        query+= "ORDER BY District, State, Year"
         cursor.execute(query, params)
 
         results = cursor.fetchall()
@@ -98,13 +98,13 @@ class ActionFetchGroundwaterLevelByYearAndState(Action):
             water_level = fetch_water_level(year, state=state)
 
             if water_level:
-                table_message = "Year\t|\tDistrict\t|\tState\t|\tWater Level"
+                table_message = "Year\t|\tDistrict\t|\tState\t|\tWater Level<br>"
                 table_rows = ''
                 for row in water_level:
-                    table_rows+= (f"\n{row[0]} | {row[1]} | {row[2]} | {row[3]}")
+                    table_rows+= (f"{row[0]} | {row[1]} | {row[2]} | {row[3]}<br>")
 
                 table_message+=table_rows
-                dispatcher.utter_message(text=f"The groundwater levels in {state} for {year} are:\n{table_message}")
+                dispatcher.utter_message(text=f"The groundwater levels in {state} for {year} are:<br>{table_message}")
             elif (water_level == ""):
                 dispatcher.utter_message(text=f"Sorry, I couldn't find groundwater level data for {state} in {convert_to_fiscal_year(int(year))}.")
         else:
@@ -125,13 +125,13 @@ class ActionFetchGroundwaterLevelByYearAndDistrict(Action):
             water_level = fetch_water_level(year, district=district)
 
             if water_level:
-                table_message = "Year\t|\tDistrict\t|\tState\t|\tWater Level"
+                table_message = "Year\t|\tDistrict\t|\tState\t|\tWater Level<br>"
                 table_rows = ''
                 for row in water_level:
-                    table_rows+= (f"\n{row[0]} | {row[1]} | {row[2]} | {row[3]}")
+                    table_rows+= (f"{row[0]} | {row[1]} | {row[2]} | {row[3]}<br>")
 
                 table_message+=table_rows
-                dispatcher.utter_message(text=f"The groundwater levels  in {district} for {year} are:\n{table_message}")
+                dispatcher.utter_message(text=f"The groundwater levels  in {district} for {year} are:<br>{table_message}")
             elif (water_level == ""):
                 dispatcher.utter_message(text=f"Sorry, I couldn't find groundwater level data for {district} in {convert_to_fiscal_year(int(year))}.")
         else:
@@ -156,10 +156,10 @@ class ActionFetchGroundwaterLevelByYearStateAndDistrict(Action):
                 table_message = "Year\t|\tDistrict\t|\tState\t|\tWater Level"
                 table_rows = ''
                 for row in water_level:
-                    table_rows+= (f"\n{row[0]} | {row[1]} | {row[2]} | {row[3]}")
+                    table_rows+= (f"<br>{row[0]} | {row[1]} | {row[2]} | {row[3]}")
 
                 table_message+=table_rows
-                dispatcher.utter_message(text=f"The groundwater levels in {district}, {state} in for {year} are:\n{table_message}")
+                dispatcher.utter_message(text=f"The groundwater levels in {district}, {state} in for {year} are:<br>{table_message}")
             elif (water_level == ""):
                 dispatcher.utter_message(text=f"Sorry, I couldn't find groundwater level data for {district}, {state} in {convert_to_fiscal_year(int(year))}.")
         else:
@@ -251,10 +251,10 @@ class ActionQueryTerm(Action):
                     result = cursor.fetchall()
 
                     if result:
-                        table_message= f"{row[0].capitalize()} is defined as:\n"
+                        table_message= f"{term} is defined as:<br>"
                         for row in result:
-                            table_message+=f" \t{row[1]}.\n"
-                        dispatcher.utter_message(text=f"{table_message}\nUse quotes for Multi-Word term\n")
+                            table_message+=f" \t{row[1]}<br>"
+                        dispatcher.utter_message(text=f"{table_message}<br>Use quotes for Multi-Word term<br>")
                     else:
                         dispatcher.utter_message(text=f"Sorry, I couldn't find the definition of '{term}'. Please check the spelling again or Use quotes for Multi-Word term")
                 except mysql.connector.Error as err:

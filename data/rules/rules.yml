@@ -60,15 +60,11 @@ rules:
       - intent: ask_importance
       - action: utter_importance
 
-  - rule: Provide conservation tips
-    steps:
-      - intent: ask_conservation
-      - action: utter_conservation
 
   - rule: Provide information on pollution
     steps:
       - intent: ask_pollution
-      - action: utter_pollution
+      - action: utter_pollution_control
 
   - rule: Provide groundwater quality details
     steps:
@@ -144,17 +140,6 @@ rules:
           - state
       - slot_was_set:
           - district
-
-  # Rule: Ask for state or district if missing
-  - rule: Ask for state or district if missing
-    steps:
-      - slot_was_set:
-          - year
-      - slot_was_set:
-          - state: null
-      - slot_was_set:
-          - district: null
-      - action: utter_ask_for_state_or_district
 
   # Rule: If user provides both state and district
   - rule: Handle groundwater query by year, state, and district
